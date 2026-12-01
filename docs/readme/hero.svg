@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="540" viewBox="0 0 1440 540" role="img" aria-labelledby="title desc">
+  <title id="title">Zaytouna — Sourcing and Tender Management</title>
+  <desc id="desc">An olive green and cream editorial banner with an abstract olive branch and connected procurement stages.</desc>
+  <defs>
+    <pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path d="M56 0H0V56" fill="none" stroke="#FBF3DF" stroke-opacity=".045"/>
+    </pattern>
+  </defs>
+  <rect width="1440" height="540" rx="20" fill="#10261A"/>
+  <rect width="1440" height="540" rx="20" fill="url(#grid)"/>
+  <path d="M0 0H1440" stroke="#DCEB4B" stroke-width="8"/>
+  <circle cx="1225" cy="216" r="174" fill="#17402A"/>
+  <circle cx="1225" cy="216" r="205" fill="none" stroke="#4E6B2F" stroke-opacity=".35"/>
+  <g fill="none" stroke="#F0E4C2" stroke-width="2.5" stroke-linecap="round">
+    <path d="M1126 337C1175 276 1228 209 1290 112"/>
+    <path d="M1195 249C1166 236 1144 208 1146 180C1177 188 1195 217 1195 249Z" fill="#4E6B2F"/>
+    <path d="M1215 224C1252 230 1284 212 1296 186C1260 182 1230 199 1215 224Z" fill="#4E6B2F"/>
+    <path d="M1248 178C1222 163 1211 136 1216 111C1243 125 1255 151 1248 178Z" fill="#4E6B2F"/>
+    <path d="M1264 151C1294 153 1320 136 1329 110C1298 111 1274 127 1264 151Z" fill="#4E6B2F"/>
+    <path d="M1165 287C1132 278 1108 255 1104 228C1136 231 1161 254 1165 287Z" fill="#4E6B2F"/>
+    <path d="M1177 273C1214 285 1243 275 1263 252C1228 241 1197 250 1177 273Z" fill="#4E6B2F"/>
+  </g>
+  <ellipse cx="1207" cy="260" rx="11" ry="16" transform="rotate(32 1207 260)" fill="#DCEB4B"/>
+  <ellipse cx="1262" cy="191" rx="9" ry="14" transform="rotate(32 1262 191)" fill="#DCEB4B"/>
+  <text x="76" y="76" font-family="Consolas,monospace" font-size="13" letter-spacing="3" fill="#DCEB4B">PROCUREMENT / CONNECTED</text>
+  <text x="70" y="203" font-family="Georgia,serif" font-size="106" letter-spacing="4" fill="#FBF3DF">ZAYTOUNA</text>
+  <text x="77" y="258" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="600" fill="#FBF3DF">Sourcing &amp; Tender Management</text>
+  <text x="77" y="306" font-family="Segoe UI,Arial,sans-serif" font-size="19" fill="#BBC6AA">From the first request to the final award.</text>
+  <path d="M77 375H1363" stroke="#F0E4C2" stroke-opacity=".18"/>
+  <g font-family="Consolas,monospace" font-size="13" letter-spacing="1.5" fill="#DCEB4B">
+    <text x="77" y="427">01 / REQUEST</text>
+    <text x="401" y="427">02 / SOURCE</text>
+    <text x="724" y="427">03 / EVALUATE</text>
+    <text x="1047" y="427">04 / AWARD</text>
+  </g>
+  <g font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#BBC6AA">
+    <text x="77" y="460">Departments &amp; purchase needs</text>
+    <text x="401" y="460">Tenders &amp; supplier offers</text>
+    <text x="724" y="460">Compliance &amp; committee review</text>
+    <text x="1047" y="460">Approvals &amp; final decisions</text>
+  </g>
+  <text x="77" y="509" font-family="Consolas,monospace" font-size="10" letter-spacing="2" fill="#82977B">ASP.NET CORE MVC</text>
+  <text x="1363" y="509" text-anchor="end" font-family="Consolas,monospace" font-size="10" letter-spacing="2" fill="#82977B">STMS / ACADEMIC PROJECT</text>
+</svg>
